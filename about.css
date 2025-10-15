@@ -1,0 +1,280 @@
+.about-hero {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  padding: 150px 0 100px;
+  text-align: center;
+  color: white;
+}
+
+.about-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+.about-hero p {
+  font-size: 1.3rem;
+  color: #ccc;
+}
+
+/* História */
+.history-section {
+  padding: 100px 0;
+  background: white;
+}
+
+.history-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.history-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+}
+
+.history-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #555;
+  text-align: justify;
+}
+
+.history-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Missão, Visão e Valores */
+.mvv-section {
+  padding: 100px 0;
+  background: #f8f8f8;
+}
+
+.mvv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.mvv-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.mvv-card:hover {
+  transform: translateY(-10px);
+}
+
+.mvv-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.mvv-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+.mvv-card p,
+.mvv-card ul {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.mvv-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mvv-card ul li {
+  padding: 8px 0;
+  padding-left: 25px;
+  position: relative;
+}
+
+.mvv-card ul li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #d4af37;
+  font-weight: bold;
+}
+
+/* Diferenciais */
+.differentials-section {
+  padding: 100px 0;
+  background: white;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: #1a1a1a;
+}
+
+.differentials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.differential-card {
+  padding: 40px;
+  border: 2px solid #f0f0f0;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.differential-card:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #d4af37, #f4d03f);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.differential-card:hover:before {
+  transform: scaleX(1);
+}
+
+.differential-card:hover {
+  border-color: #d4af37;
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+}
+
+.differential-number {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #f0f0f0;
+  margin-bottom: 20px;
+}
+
+.differential-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.differential-card p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #666;
+}
+
+/* Números */
+.numbers-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  color: white;
+}
+
+.numbers-section .section-title {
+  color: white;
+}
+
+.numbers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.number-card {
+  text-align: center;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.number-card:hover {
+  background: rgba(212, 175, 55, 0.1);
+  transform: scale(1.05);
+}
+
+.number {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.number-card p {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* Prêmios */
+.awards-section {
+  padding: 100px 0;
+  background: #f8f8f8;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.award-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid #d4af37;
+}
+
+.award-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.award-year {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.award-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+.award-card p {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .history-content,
+  .mvv-grid,
+  .differentials-grid,
+  .numbers-grid,
+  .awards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero h1 {
+    font-size: 2.5rem;
+  }
+}

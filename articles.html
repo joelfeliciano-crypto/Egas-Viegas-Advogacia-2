@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigos Jurídicos | Egas Viegas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="articles.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">EGAS VIEGAS</a>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Início</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Sobre</a>
+                <a href="areas.html" class="nav-link" data-i18n="nav_areas">Áreas de Atuação</a>
+                <a href="team.html" class="nav-link" data-i18n="nav_team">Equipe</a>
+                <a href="articles.html" class="nav-link active" data-i18n="nav_articles">Artigos</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contato</a>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="pt">PT</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+     Hero Section 
+    <section class="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1 class="page-title" data-i18n="articles_hero_title">Artigos Jurídicos</h1>
+            <p class="page-subtitle" data-i18n="articles_hero_subtitle">Análises aprofundadas, insights e atualizações sobre o mundo jurídico</p>
+        </div>
+    </section>
+
+     Filter Section 
+    <section class="articles-filter">
+        <div class="container">
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all" data-i18n="articles_filter_all">Todos</button>
+                <button class="filter-btn" data-filter="empresarial" data-i18n="articles_filter_corporate">Direito Empresarial</button>
+                <button class="filter-btn" data-filter="tributario" data-i18n="articles_filter_tax">Direito Tributário</button>
+                <button class="filter-btn" data-filter="trabalhista" data-i18n="articles_filter_labor">Direito Trabalhista</button>
+                <button class="filter-btn" data-filter="civil" data-i18n="articles_filter_civil">Direito Civil</button>
+                <button class="filter-btn" data-filter="penal" data-i18n="articles_filter_criminal">Direito Penal</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" data-i18n-placeholder="articles_search_placeholder" placeholder="Buscar artigos...">
+                <span class="search-icon">🔍</span>
+            </div>
+        </div>
+    </section>
+
+     Featured Article 
+    <section class="featured-article">
+        <div class="container">
+            <div class="featured-badge" data-i18n="articles_featured">Artigo em Destaque</div>
+            <div class="featured-content">
+                <div class="featured-image">
+                    <img src="/placeholder.svg?height=600&width=800" alt="Artigo em Destaque">
+                    <div class="featured-category" data-i18n="articles_cat_corporate">Direito Empresarial</div>
+                </div>
+                <div class="featured-text">
+                    <h2 data-i18n="articles_featured_title">A Nova Lei das Sociedades Anônimas: Impactos e Oportunidades para 2025</h2>
+                    <p class="featured-meta">
+                        <span data-i18n="articles_author">Por Dr. Eduardo Egas Viegas</span>
+                        <span>•</span>
+                        <span data-i18n="articles_date1">15 de Janeiro, 2025</span>
+                        <span>•</span>
+                        <span data-i18n="articles_read_time">12 min de leitura</span>
+                    </p>
+                    <p class="featured-excerpt" data-i18n="articles_featured_excerpt">
+                        A recente reforma na Lei das S.A. traz mudanças significativas para a governança corporativa no Brasil. Analisamos os principais pontos da nova legislação e como as empresas devem se preparar para as novas exigências de compliance e transparência.
+                    </p>
+                    <a href="article-detail-1.html" class="read-more-btn" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Articles Grid 
+    <section class="articles-section">
+        <div class="container">
+            <div class="articles-grid" id="articlesGrid">
+                
+                 Article 1 
+                <article class="article-card" data-category="tributario">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Reforma Tributária">
+                        <div class="article-category" data-i18n="articles_cat_tax">Direito Tributário</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article1_title">Reforma Tributária: Guia Completo para Empresas</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article1_author">Dra. Mariana Viegas</span>
+                            <span>•</span>
+                            <span data-i18n="article1_date">10 Jan 2025</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article1_excerpt">
+                            Entenda como a reforma tributária afetará sua empresa e quais medidas tomar para se adequar às novas regras do IVA dual.
+                        </p>
+                        <a href="article-detail-2.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 2 
+                <article class="article-card" data-category="trabalhista">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Direito Trabalhista">
+                        <div class="article-category" data-i18n="articles_cat_labor">Direito Trabalhista</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article2_title">Home Office e Direitos Trabalhistas: O Que Mudou</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article2_author">Dr. Rafael Mendes</span>
+                            <span>•</span>
+                            <span data-i18n="article2_date">08 Jan 2025</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article2_excerpt">
+                            Análise das novas regulamentações sobre trabalho remoto e suas implicações para empregadores e empregados.
+                        </p>
+                        <a href="article-detail-3.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 3 
+                <article class="article-card" data-category="empresarial">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Fusões e Aquisições">
+                        <div class="article-category" data-i18n="articles_cat_corporate">Direito Empresarial</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article3_title">M&A no Brasil: Tendências e Oportunidades em 2025</h3>
+                        <p class="article-meta">
+                            <span data-i18n="articles_author">Dr. Eduardo Egas Viegas</span>
+                            <span>•</span>
+                            <span data-i18n="article3_date">05 Jan 2025</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article3_excerpt">
+                            O mercado de fusões e aquisições aquece em 2025. Conheça as principais tendências e como estruturar operações de sucesso.
+                        </p>
+                        <a href="article-detail-4.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 4 
+                <article class="article-card" data-category="civil">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Direito Imobiliário">
+                        <div class="article-category" data-i18n="articles_cat_civil">Direito Civil</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article4_title">Contratos Imobiliários: Cláusulas Essenciais e Armadilhas</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article4_author">Dra. Mariana Viegas</span>
+                            <span>•</span>
+                            <span data-i18n="article4_date">03 Jan 2025</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article4_excerpt">
+                            Guia prático sobre os pontos críticos em contratos de compra, venda e locação de imóveis.
+                        </p>
+                        <a href="article-detail-5.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 5 
+                <article class="article-card" data-category="penal">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Compliance">
+                        <div class="article-category" data-i18n="articles_cat_criminal">Direito Penal</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article5_title">Compliance Penal: Prevenção de Crimes Empresariais</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article5_author">Dra. Juliana Costa</span>
+                            <span>•</span>
+                            <span data-i18n="article5_date">28 Dez 2024</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article5_excerpt">
+                            Como implementar programas eficazes de compliance para prevenir responsabilização criminal da empresa.
+                        </p>
+                        <a href="article-detail-6.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 6 
+                <article class="article-card" data-category="tributario">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Planejamento Tributário">
+                        <div class="article-category" data-i18n="articles_cat_tax">Direito Tributário</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article6_title">Planejamento Tributário Estratégico para 2025</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article6_author">Dr. Eduardo Egas Viegas</span>
+                            <span>•</span>
+                            <span data-i18n="article6_date">20 Dez 2024</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article6_excerpt">
+                            Estratégias legais para otimização tributária e redução da carga fiscal empresarial.
+                        </p>
+                        <a href="article-detail-7.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 7 
+                <article class="article-card" data-category="empresarial">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Startups">
+                        <div class="article-category" data-i18n="articles_cat_corporate">Direito Empresarial</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article7_title">Aspectos Jurídicos para Startups: Do MVP ao IPO</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article7_author">Dr. Rafael Mendes</span>
+                            <span>•</span>
+                            <span data-i18n="article7_date">15 Dez 2024</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article7_excerpt">
+                            Guia completo sobre estruturação jurídica, captação de investimentos e proteção de propriedade intelectual.
+                        </p>
+                        <a href="article-detail-8.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 8 
+                <article class="article-card" data-category="trabalhista">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Benefícios">
+                        <div class="article-category" data-i18n="articles_cat_labor">Direito Trabalhista</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article8_title">Benefícios Flexíveis: Vantagens e Aspectos Legais</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article8_author">Dr. Rafael Mendes</span>
+                            <span>•</span>
+                            <span data-i18n="article8_date">10 Dez 2024</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article8_excerpt">
+                            Como implementar programas de benefícios flexíveis em conformidade com a legislação trabalhista.
+                        </p>
+                        <a href="article-detail-9.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                 Article 9 
+                <article class="article-card" data-category="civil">
+                    <div class="article-image">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Sucessão">
+                        <div class="article-category" data-i18n="articles_cat_civil">Direito Civil</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 data-i18n="article9_title">Planejamento Sucessório: Protegendo o Patrimônio Familiar</h3>
+                        <p class="article-meta">
+                            <span data-i18n="article9_author">Dra. Mariana Viegas</span>
+                            <span>•</span>
+                            <span data-i18n="article9_date">05 Dez 2024</span>
+                        </p>
+                        <p class="article-excerpt" data-i18n="article9_excerpt">
+                            Estratégias para organizar a sucessão patrimonial e evitar conflitos familiares.
+                        </p>
+                        <a href="article-detail-10.html" class="article-link" data-i18n="articles_read_more">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+            </div>
+
+             Pagination 
+            <div class="pagination">
+                <button class="page-btn" disabled>← <span data-i18n="articles_prev">Anterior</span></button>
+                <div class="page-numbers">
+                    <button class="page-num active">1</button>
+                    <button class="page-num">2</button>
+                    <button class="page-num">3</button>
+                    <span>...</span>
+                    <button class="page-num">8</button>
+                </div>
+                <button class="page-btn"><span data-i18n="articles_next">Próximo</span> →</button>
+            </div>
+        </div>
+    </section>
+
+     Newsletter CTA 
+    <section class="newsletter-cta">
+        <div class="container">
+            <h2 data-i18n="articles_newsletter_title">Receba Nossos Artigos por E-mail</h2>
+            <p data-i18n="articles_newsletter_text">Inscreva-se para receber análises jurídicas, atualizações legislativas e insights exclusivos.</p>
+            <form class="newsletter-form-large">
+                <input type="email" data-i18n-placeholder="articles_newsletter_placeholder" placeholder="Digite seu e-mail">
+                <button type="submit" data-i18n="articles_newsletter_button">Inscrever-se Gratuitamente</button>
+            </form>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EGAS VIEGAS</h3>
+                    <p data-i18n="footer_tagline">Advocacia de excelência com tradição e inovação desde 1998.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Instagram">ig</a>
+                        <a href="#" aria-label="Facebook">fb</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_areas_title">Áreas de Atuação</h4>
+                    <ul>
+                        <li><a href="areas.html" data-i18n="area1_title">Direito Empresarial</a></li>
+                        <li><a href="areas.html" data-i18n="area2_title">Direito Civil</a></li>
+                        <li><a href="areas.html" data-i18n="area3_title">Direito Trabalhista</a></li>
+                        <li><a href="areas.html" data-i18n="area4_title">Direito Tributário</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_institutional">Institucional</h4>
+                    <ul>
+                        <li><a href="about.html" data-i18n="footer_about">Sobre Nós</a></li>
+                        <li><a href="team.html" data-i18n="footer_team">Nossa Equipe</a></li>
+                        <li><a href="articles.html" data-i18n="nav_articles">Artigos</a></li>
+                        <li><a href="contact.html" data-i18n="footer_contact">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_newsletter_title">Newsletter</h4>
+                    <p data-i18n="footer_newsletter_text">Receba atualizações jurídicas e novidades do escritório.</p>
+                    <form class="newsletter-form">
+                        <input type="email" data-i18n-placeholder="footer_newsletter_placeholder" placeholder="Seu e-mail">
+                        <button type="submit" data-i18n="footer_newsletter_button">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">&copy; 2025 Egas Viegas Advocacia. Todos os direitos reservados.</p>
+                <p data-i18n="footer_oab">OAB/SP - Registro de Sociedade de Advogados nº 12.345</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="articles.js"></script>
+</body>
+</html>

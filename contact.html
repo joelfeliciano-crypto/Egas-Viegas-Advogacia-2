@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Egas Viegas Advocacia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">EGAS VIEGAS</a>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Início</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Sobre</a>
+                <a href="areas.html" class="nav-link" data-i18n="nav_areas">Áreas de Atuação</a>
+                <a href="team.html" class="nav-link" data-i18n="nav_team">Equipe</a>
+                <a href="articles.html" class="nav-link active" data-i18n="nav_articles">Artigos</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contato</a>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="pt">PT</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1 class="fade-in">Entre em Contato</h1>
+            <p class="fade-in">Estamos prontos para atender você e oferecer a melhor solução jurídica</p>
+        </div>
+    </section>
+
+    <!-- Informações de Contato -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="info-card fade-in">
+                    <div class="info-icon">📍</div>
+                    <h3>Endereço Principal</h3>
+                    <p>Av. Paulista, 1500 - 15º andar</p>
+                    <p>Bela Vista, São Paulo - SP</p>
+                    <p>CEP: 01310-100</p>
+                </div>
+
+                <div class="info-card fade-in">
+                    <div class="info-icon">📞</div>
+                    <h3>Telefones</h3>
+                    <p><strong>Principal:</strong> (11) 3456-7890</p>
+                    <p><strong>WhatsApp:</strong> (11) 98765-4321</p>
+                    <p><strong>Fax:</strong> (11) 3456-7891</p>
+                </div>
+
+                <div class="info-card fade-in">
+                    <div class="info-icon">✉️</div>
+                    <h3>E-mails</h3>
+                    <p><strong>Geral:</strong> contato@egasviegas.com.br</p>
+                    <p><strong>Novos Clientes:</strong> novosclientes@egasviegas.com.br</p>
+                    <p><strong>Parcerias:</strong> parcerias@egasviegas.com.br</p>
+                </div>
+
+                <div class="info-card fade-in">
+                    <div class="info-icon">🕐</div>
+                    <h3>Horário de Atendimento</h3>
+                    <p><strong>Segunda a Sexta:</strong> 8h às 19h</p>
+                    <p><strong>Sábado:</strong> 9h às 13h</p>
+                    <p><strong>Plantão 24h:</strong> Casos urgentes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Contato -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-wrapper fade-in">
+                <div class="form-header">
+                    <h2>Envie sua Mensagem</h2>
+                    <p>Preencha o formulário abaixo e nossa equipe entrará em contato em até 24 horas</p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nome Completo *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Telefone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Empresa (opcional)</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="area">Área de Interesse *</label>
+                        <select id="area" name="area" required>
+                            <option value="">Selecione uma área</option>
+                            <option value="empresarial">Direito Empresarial</option>
+                            <option value="trabalhista">Direito Trabalhista</option>
+                            <option value="tributario">Direito Tributário</option>
+                            <option value="imobiliario">Direito Imobiliário</option>
+                            <option value="familia">Direito de Família</option>
+                            <option value="consumidor">Direito do Consumidor</option>
+                            <option value="digital">Direito Digital</option>
+                            <option value="saude">Direito da Saúde</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Assunto *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label>
+                            <input type="checkbox" name="urgency" id="urgency">
+                            <span>Este é um caso urgente</span>
+                        </label>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label>
+                            <input type="checkbox" name="privacy" id="privacy" required>
+                            <span>Concordo com a <a href="#">Política de Privacidade</a> e autorizo o uso dos meus dados *</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-button">Enviar Mensagem</button>
+                </form>
+
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Outros Escritórios -->
+    <section class="offices-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Nossos Escritórios</h2>
+            <div class="offices-grid">
+                <div class="office-card fade-in">
+                    <h3>São Paulo - Sede</h3>
+                    <p>Av. Paulista, 1500 - 15º andar</p>
+                    <p>Bela Vista, São Paulo - SP</p>
+                    <p>CEP: 01310-100</p>
+                    <p><strong>Tel:</strong> (11) 3456-7890</p>
+                </div>
+
+                <div class="office-card fade-in">
+                    <h3>Rio de Janeiro</h3>
+                    <p>Av. Rio Branco, 1000 - 20º andar</p>
+                    <p>Centro, Rio de Janeiro - RJ</p>
+                    <p>CEP: 20040-001</p>
+                    <p><strong>Tel:</strong> (21) 3456-7890</p>
+                </div>
+
+                <div class="office-card fade-in">
+                    <h3>Brasília</h3>
+                    <p>SCS Quadra 1, Bloco A - 10º andar</p>
+                    <p>Asa Sul, Brasília - DF</p>
+                    <p>CEP: 70300-500</p>
+                    <p><strong>Tel:</strong> (61) 3456-7890</p>
+                </div>
+
+                <div class="office-card fade-in">
+                    <h3>Belo Horizonte</h3>
+                    <p>Av. Afonso Pena, 1500 - 12º andar</p>
+                    <p>Centro, Belo Horizonte - MG</p>
+                    <p>CEP: 30130-005</p>
+                    <p><strong>Tel:</strong> (31) 3456-7890</p>
+                </div>
+
+                <div class="office-card fade-in">
+                    <h3>Porto Alegre</h3>
+                    <p>Av. Borges de Medeiros, 1000 - 8º andar</p>
+                    <p>Centro, Porto Alegre - RS</p>
+                    <p>CEP: 90020-025</p>
+                    <p><strong>Tel:</strong> (51) 3456-7890</p>
+                </div>
+
+                <div class="office-card fade-in">
+                    <h3>Curitiba</h3>
+                    <p>Rua XV de Novembro, 1500 - 10º andar</p>
+                    <p>Centro, Curitiba - PR</p>
+                    <p>CEP: 80020-310</p>
+                    <p><strong>Tel:</strong> (41) 3456-7890</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Perguntas Frequentes</h2>
+            <div class="faq-list">
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Como funciona a primeira consulta?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A primeira consulta pode ser agendada por telefone, e-mail ou através do formulário de contato. Durante a consulta, um de nossos advogados especializados irá ouvir seu caso, analisar a documentação e apresentar as melhores estratégias jurídicas. A primeira consulta tem duração de aproximadamente 1 hora.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Qual o valor dos honorários?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Os honorários variam de acordo com a complexidade do caso e a área de atuação. Trabalhamos com diferentes modalidades: honorários fixos, por hora, percentual sobre o êxito ou mensalidades para assessoria contínua. Durante a primeira consulta, apresentamos uma proposta transparente e detalhada.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Vocês atendem casos em todo o Brasil?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Temos escritórios em 8 capitais brasileiras e parcerias estratégicas em todas as regiões do país. Além disso, utilizamos tecnologia para atendimento remoto, permitindo assessoria jurídica de qualidade independentemente da sua localização.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Quanto tempo leva para ter uma resposta sobre meu caso?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Após o primeiro contato, nossa equipe analisa o caso em até 24 horas úteis e retorna com uma avaliação preliminar. Para casos urgentes, oferecemos atendimento prioritário e plantão 24 horas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Como posso acompanhar o andamento do meu processo?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Disponibilizamos uma plataforma online exclusiva onde você pode acompanhar em tempo real todas as movimentações do seu processo, acessar documentos, enviar mensagens para sua equipe jurídica e receber notificações automáticas sobre atualizações importantes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Vocês oferecem parcelamento?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, oferecemos diversas opções de parcelamento para facilitar o acesso aos nossos serviços. As condições são discutidas individualmente durante a primeira consulta, sempre buscando a melhor solução para cada cliente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EGAS VIEGAS</h3>
+                    <p>Excelência jurídica com tradição e inovação</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Sobre</a></li>
+                        <li><a href="areas.html">Áreas de Atuação</a></li>
+                        <li><a href="team.html">Equipe</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>contato@egasviegas.com.br</p>
+                    <p>(11) 3456-7890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Egas Viegas Advocacia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Adding translations script -->
+    <script src="translations.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
